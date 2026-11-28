@@ -1,0 +1,329 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>Arab Titans Trading Est. — Products &amp; Services Catalog</title>
+<!--
+  Source of assets/docs/arab-titans-trading-catalog.pdf
+  Regenerate (from the repo root):
+    chrome --headless=new --allow-file-access-from-files --no-pdf-header-footer \
+           --virtual-time-budget=30000 --print-to-pdf=assets/docs/arab-titans-trading-catalog.pdf \
+           file:///<repo>/catalog-src/catalog.html
+  Product data comes from ../assets/js/products.js, the same file the website uses.
+-->
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Inter+Tight:wght@500;600;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<style>
+  @page { size: A4; margin: 0; }
+  :root { --red: #c1121f; --red-tint: #f7d6d8; --ink: #1b1b1b; --paper: #f4f4f4; --muted: #6b6b6b; --line: #e8e8e8; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body { font-family: "Inter", "IBM Plex Sans Arabic", sans-serif; color: var(--ink); background: #888; font-size: 8.5pt; line-height: 1.45; }
+  .ar { font-family: "IBM Plex Sans Arabic", sans-serif; direction: rtl; unicode-bidi: isolate; }
+  .disp { font-family: "Inter Tight", "Inter", sans-serif; letter-spacing: -0.02em; }
+  @media screen { .page { margin: 10mm auto; box-shadow: 0 6px 30px rgba(0,0,0,.25); } }
+
+  /* ---------- page frame ---------- */
+  .page { width: 210mm; height: 297mm; position: relative; overflow: hidden; background: #fff; page-break-after: always; break-after: page; }
+  .page:last-child { page-break-after: auto; break-after: auto; }
+  .head { height: 17mm; padding: 0 14mm; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid var(--line); }
+  .brand { display: flex; align-items: center; gap: 2.6mm; }
+  .brand img { height: 8.5mm; }
+  .brand b { display: block; font-family: "Inter Tight", sans-serif; font-weight: 800; font-size: 9.5pt; letter-spacing: .04em; line-height: 1; }
+  .brand small { display: block; font-size: 5.6pt; font-weight: 600; letter-spacing: .34em; color: #8a8a8a; margin-top: 1mm; }
+  .head .sec { text-align: right; font-size: 7.5pt; color: var(--muted); line-height: 1.3; }
+  .head .sec .ar { display: block; font-size: 7.5pt; }
+  .body { position: absolute; top: 17mm; left: 0; right: 0; bottom: 13mm; padding: 8mm 14mm 0; overflow: hidden; }
+  .foot { position: absolute; left: 0; right: 0; bottom: 0; height: 13mm; padding: 0 14mm; display: flex; align-items: center; justify-content: space-between; border-top: 1px solid var(--line); font-size: 7pt; color: #8a8a8a; }
+  .foot .pn { background: var(--red); color: #fff; font-weight: 700; font-size: 8pt; min-width: 9mm; height: 6.5mm; display: inline-flex; align-items: center; justify-content: center; }
+
+  /* ---------- section title ---------- */
+  .stitle { display: flex; align-items: flex-end; gap: 5mm; padding-bottom: 5mm; margin-bottom: 6mm; border-bottom: 2px solid var(--ink); }
+  .stitle .num { font-family: "Inter Tight", sans-serif; font-size: 30pt; font-weight: 800; color: var(--red); line-height: .9; letter-spacing: -0.03em; }
+  .stitle h2 { font-family: "Inter Tight", sans-serif; font-size: 21pt; font-weight: 700; letter-spacing: -0.025em; line-height: 1; }
+  .stitle .ar { font-size: 11pt; color: var(--muted); margin-left: auto; font-weight: 600; }
+  .cont { font-size: 8pt; color: var(--muted); margin-bottom: 5mm; font-weight: 600; letter-spacing: .02em; }
+  .cont b { color: var(--red); }
+
+  /* ---------- product cards ---------- */
+  .grid { display: grid; gap: 4mm; align-content: start; }
+  .g2 { grid-template-columns: 1fr 1fr; }
+  .g3 { grid-template-columns: 1fr 1fr 1fr; }
+  .card { border: 1px solid var(--line); break-inside: avoid; display: flex; flex-direction: column; }
+  .card .im { height: 30mm; display: flex; align-items: center; justify-content: center; padding: 2.5mm; border-bottom: 1px solid var(--line); background: #fff; }
+  .card .im img { max-width: 100%; max-height: 100%; object-fit: contain; }
+  .card .im.photo { padding: 0; }
+  .card .im.photo img { width: 100%; height: 100%; object-fit: cover; }
+  .g2 .card .im { height: 40mm; }
+  .card .tx { padding: 3mm 3.2mm 3.2mm; }
+  .card h3 { font-family: "Inter Tight", sans-serif; font-size: 10pt; font-weight: 700; letter-spacing: -0.01em; line-height: 1.2; }
+  .card h3 + .ar { font-size: 7.6pt; color: var(--muted); margin-top: .6mm; }
+  .specs { margin-top: 2.2mm; font-size: 6.9pt; line-height: 1.38; }
+  .specs div { display: grid; grid-template-columns: 17mm 1fr; gap: 1.5mm; padding: 1.1mm 0; border-top: 1px solid #f0f0f0; }
+  .g2 .specs div { grid-template-columns: 20mm 1fr; }
+  .specs dt { color: #8a8a8a; }
+  .specs dd { color: #2a2a2a; overflow-wrap: anywhere; }
+
+  /* ---------- wide blocks (plates, valves, equipment, ...) ---------- */
+  .wide { border: 1px solid var(--line); break-inside: avoid; margin-bottom: 5mm; display: grid; grid-template-columns: 58mm 1fr; }
+  .wide .im { min-height: 44mm; background: var(--paper); }
+  .wide .im img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .wide .tx { padding: 4mm 5mm 4.5mm; }
+  .wide h3 { font-family: "Inter Tight", sans-serif; font-size: 12.5pt; font-weight: 700; letter-spacing: -0.015em; line-height: 1.2; }
+  .wide h3 + .ar { font-size: 8.5pt; color: var(--muted); margin-top: .8mm; }
+  .wide p.d { margin-top: 2.5mm; font-size: 8pt; color: #3a3a3a; line-height: 1.5; }
+  .wide p.d.ar { font-size: 8pt; color: var(--muted); margin-top: 1.5mm; }
+  .wide .specs { max-width: 110mm; }
+  .wide .full { grid-column: 1 / -1; padding: 0 5mm 4.5mm; }
+  .lists { margin-top: 3mm; display: grid; gap: 3mm; }
+  .lists h4 { font-size: 7.8pt; font-weight: 700; margin-bottom: 1.2mm; }
+  .lists h4 .ar { font-weight: 600; color: var(--muted); margin-left: 2.5mm; }
+  ul.dots { list-style: none; display: grid; gap: .8mm 5mm; font-size: 7.6pt; }
+  ul.dots.c2 { grid-template-columns: 1fr 1fr; }
+  ul.dots.c3 { grid-template-columns: 1fr 1fr 1fr; }
+  ul.dots li { position: relative; padding-left: 3mm; }
+  ul.dots li::before { content: ""; position: absolute; left: 0; top: 1.6mm; width: 1.3mm; height: 1.3mm; border-radius: 50%; background: var(--red); }
+  ul.dots li .ar { display: block; color: var(--muted); font-size: 7pt; text-align: left; direction: rtl; }
+  table.st { width: 100%; border-collapse: collapse; font-size: 6.9pt; margin-top: 1mm; }
+  table.st th { text-align: left; background: var(--paper); padding: 1.3mm 2mm; font-weight: 700; }
+  table.st td { padding: 1.2mm 2mm; border-top: 1px solid #eee; vertical-align: top; }
+  table.st td:first-child { color: #7a7a7a; white-space: nowrap; }
+  .note { background: var(--ink); color: #fff; padding: 5mm 6mm; display: flex; gap: 4mm; align-items: flex-start; margin-top: 5mm; break-inside: avoid; font-size: 8.5pt; line-height: 1.5; }
+  .note i { width: 2mm; height: 2mm; border-radius: 50%; background: var(--red); flex-shrink: 0; margin-top: 1.4mm; }
+  .note .ar { color: rgba(255,255,255,.7); margin-top: 1.5mm; }
+
+  /* ---------- cover ---------- */
+  .cover { background: var(--ink); color: #fff; }
+  .cover .bg { position: absolute; inset: 0; background-size: cover; background-position: 60% 50%; }
+  .cover .shade { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(10,10,12,.55) 0%, rgba(10,10,12,.35) 35%, rgba(10,10,12,.92) 78%), radial-gradient(70% 45% at 0% 100%, rgba(193,18,31,.45), transparent 70%); }
+  .cover .in { position: absolute; inset: 0; padding: 16mm 16mm 18mm; display: flex; flex-direction: column; }
+  .cover .brand b { font-size: 12pt; color: #fff; }
+  .cover .brand small { color: rgba(255,255,255,.7); font-size: 6.5pt; }
+  .cover .brand img { height: 12mm; }
+  .cover .kick { margin-top: auto; display: inline-flex; align-items: center; gap: 2mm; border: 1px solid rgba(255,255,255,.5); border-radius: 99px; padding: 1.2mm 3.5mm; font-size: 8pt; width: max-content; }
+  .cover .kick::before { content: ""; width: 1.6mm; height: 1.6mm; border-radius: 50%; background: var(--red); }
+  .cover h1 { font-family: "Inter Tight", sans-serif; font-weight: 800; text-transform: uppercase; font-size: 46pt; line-height: .98; letter-spacing: -0.035em; margin-top: 6mm; }
+  .cover h1 em { font-style: normal; color: var(--red); }
+  .cover .arname { font-size: 20pt; font-weight: 700; margin-top: 5mm; }
+  .cover .sub { margin-top: 4mm; font-size: 10pt; color: rgba(255,255,255,.82); max-width: 135mm; line-height: 1.55; }
+  .cover .bar { margin-top: 10mm; display: flex; justify-content: space-between; align-items: center; padding-top: 5mm; border-top: 1px solid rgba(255,255,255,.25); font-size: 8.5pt; color: rgba(255,255,255,.85); }
+  .cover .bar .tag { background: var(--red); color: #fff; padding: 2mm 4mm; font-weight: 700; }
+
+  /* ---------- about / contents / approvals / back ---------- */
+  .lead { font-family: "Inter Tight", sans-serif; font-size: 17pt; font-weight: 600; line-height: 1.22; letter-spacing: -0.02em; }
+  .lead + .ar { font-size: 11pt; color: var(--muted); margin-top: 3mm; line-height: 1.6; }
+  .cols2 { display: grid; grid-template-columns: 1fr 1fr; gap: 7mm; }
+  .pill { display: inline-flex; align-items: center; gap: 1.6mm; border: 1px solid var(--ink); border-radius: 99px; padding: .8mm 3mm; font-size: 7pt; font-weight: 600; margin-bottom: 3mm; }
+  .pill::before { content: ""; width: 1.4mm; height: 1.4mm; border-radius: 50%; background: var(--red); }
+  .txt p { font-size: 8.4pt; color: #3a3a3a; line-height: 1.6; margin-top: 2mm; }
+  .txt p.ar { color: var(--muted); }
+  .vm { border-top: 2px solid var(--ink); padding-top: 3mm; }
+  .vm h4 { font-family: "Inter Tight", sans-serif; font-size: 11pt; font-weight: 700; }
+  .vm h4 .ar { font-size: 9pt; color: var(--red); margin-left: 2.5mm; }
+  .stats { display: grid; grid-template-columns: repeat(4, 1fr); background: var(--red); color: #fff; margin-top: 7mm; }
+  .stats div { padding: 5mm; border-right: 1px solid rgba(255,255,255,.2); }
+  .stats div:last-child { border-right: 0; }
+  .stats b { display: block; font-family: "Inter Tight", sans-serif; font-size: 22pt; font-weight: 700; line-height: 1; letter-spacing: -0.03em; }
+  .stats span { display: block; font-size: 7.5pt; margin-top: 2mm; color: rgba(255,255,255,.9); }
+  .photo-band { height: 62mm; margin-top: 7mm; background-size: cover; background-position: center 35%; }
+
+  .toc { margin-top: 2mm; }
+  .toc a { display: grid; grid-template-columns: 13mm 1fr auto 12mm; align-items: baseline; gap: 3mm; padding: 3.1mm 0; border-bottom: 1px solid var(--line); color: inherit; text-decoration: none; }
+  .toc .n { font-family: "Inter Tight", sans-serif; font-weight: 800; color: var(--red); font-size: 12pt; }
+  .toc .t { font-family: "Inter Tight", sans-serif; font-weight: 600; font-size: 12pt; letter-spacing: -0.01em; }
+  .toc .t small { font-family: "Inter", sans-serif; display: block; font-size: 7pt; color: #8a8a8a; font-weight: 500; letter-spacing: 0; margin-top: .6mm; }
+  .toc .a { font-size: 9pt; color: var(--muted); }
+  .toc .p { text-align: right; font-weight: 700; font-size: 10pt; }
+  .toc .grp { font-size: 7.5pt; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: #8a8a8a; margin: 6mm 0 1mm; }
+
+  .appr { display: grid; grid-template-columns: repeat(5, 1fr); gap: 3mm; margin-top: 4mm; }
+  .appr div { border: 1px solid var(--line); height: 34mm; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2.5mm; padding: 2mm; text-align: center; }
+  .appr img { max-height: 13mm; max-width: 28mm; object-fit: contain; }
+  .appr small { font-size: 6.5pt; color: #8a8a8a; display: block; }
+  .appr b { font-size: 8.5pt; }
+  .clients { display: grid; grid-template-columns: repeat(5, 1fr); border-top: 1px solid var(--line); border-left: 1px solid var(--line); margin-top: 4mm; }
+  .clients div { height: 19mm; border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); display: flex; align-items: center; justify-content: center; padding: 2mm 3mm; }
+  .clients img { max-width: 100%; max-height: 100%; object-fit: contain; }
+
+  .back { background: var(--red); color: #fff; }
+  .back .in { position: absolute; inset: 0; padding: 18mm 16mm; display: flex; flex-direction: column; }
+  .back h2 { font-family: "Inter Tight", sans-serif; font-size: 34pt; font-weight: 800; line-height: 1.02; letter-spacing: -0.035em; margin-top: auto; }
+  .back .ar.big { font-size: 15pt; font-weight: 600; margin-top: 4mm; color: rgba(255,255,255,.85); }
+  .back .ct { margin-top: 10mm; display: grid; grid-template-columns: 1fr 1fr; gap: 6mm 10mm; border-top: 1px solid rgba(255,255,255,.3); padding-top: 7mm; font-size: 9.5pt; }
+  .back .ct small { display: block; font-size: 7pt; letter-spacing: .14em; text-transform: uppercase; color: rgba(255,255,255,.7); margin-bottom: 1.2mm; font-weight: 600; }
+  .back .wm { position: absolute; right: -6mm; top: 8mm; font-family: "Inter Tight", sans-serif; font-weight: 800; font-size: 120pt; line-height: .8; color: rgba(255,255,255,.08); letter-spacing: -0.04em; }
+</style>
+</head>
+<body>
+<div id="book"></div>
+
+<script src="../assets/js/products.js"></script>
+<script>
+// Wait for the web fonts before measuring pages, otherwise page breaks are computed with fallback fonts.
+const FONTS = ["400 10pt Inter","600 10pt Inter","700 10pt Inter","700 10pt \"Inter Tight\"","800 10pt \"Inter Tight\"","400 10pt \"IBM Plex Sans Arabic\"","600 10pt \"IBM Plex Sans Arabic\""];
+Promise.all(FONTS.map(f => document.fonts.load(f, "Aa عربي"))).catch(() => {}).then(function () {
+  const IMG = "../assets/img/";
+  const esc = s => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+  const ar = (s, tag = "div", cls = "") => `<${tag} class="ar ${cls}">${esc(s)}</${tag}>`;
+  const book = document.getElementById("book");
+  const pages = [];   // { el, section }
+  const toc = [];     // { num, en, ar, page }
+
+  const brand = () => `<div class="brand"><img src="${IMG}titans-shield.png" alt=""><span><b>ARAB TITANS</b><small>TRADING EST.</small></span></div>`;
+
+  function newPage(section) {
+    const el = document.createElement("section");
+    el.className = "page";
+    el.innerHTML = `<div class="head">${brand()}<div class="sec">${section ? esc(section[0]) + ar(section[1], "span") : ""}</div></div>
+      <div class="body"></div>
+      <div class="foot"><span>Arab Titans Trading Est. &nbsp;·&nbsp; <span class="ar" style="display:inline">مؤسسة جبابرة العرب للتجارة</span> &nbsp;·&nbsp; www.arabtitan.com</span><span class="pn"></span></div>`;
+    book.appendChild(el);
+    pages.push(el);
+    return el.querySelector(".body");
+  }
+  const overflows = body => body.scrollHeight > body.clientHeight + 1;
+  function fresh(html) { const t = document.createElement("template"); t.innerHTML = html.trim(); return t.content.firstElementChild; }
+
+  // Place blocks one after another, starting a new page whenever the current one is full.
+  function flow(section, num, blocks, gridClass, intro) {
+    let body = newPage(section.name);
+    toc.push({ num, en: section.name[0], ar: section.name[1], page: pages.length, count: section.items ? section.items.length : 0 });
+    body.insertAdjacentHTML("beforeend", `<div class="stitle"><span class="num">${num}</span><h2>${esc(section.name[0])}</h2>${ar(section.name[1], "span")}</div>`);
+    if (intro) body.insertAdjacentHTML("beforeend", intro);
+    let container = gridClass ? body.appendChild(fresh(`<div class="grid ${gridClass}"></div>`)) : body;
+    blocks.forEach(html => {
+      let node = fresh(html);
+      container.appendChild(node);
+      if (overflows(body)) {
+        container.removeChild(node);
+        body = newPage(section.name);
+        body.insertAdjacentHTML("beforeend", `<div class="cont"><b>${num}</b> &nbsp;${esc(section.name[0])} — continued</div>`);
+        container = gridClass ? body.appendChild(fresh(`<div class="grid ${gridClass}"></div>`)) : body;
+        container.appendChild(node);
+      }
+    });
+  }
+
+  const LABELS = typeof L !== "undefined" ? L : {};
+  const specs = s => s ? `<dl class="specs">${s.map(([k, v]) => `<div><dt>${esc(LABELS[k] ? LABELS[k][0] : k)}</dt><dd>${esc(v)}</dd></div>`).join("")}</dl>` : "";
+  const imgSrc = p => p.img.startsWith("../") ? IMG + p.img.slice(3) + ".jpg" : IMG + "products/" + p.img + ".jpg";
+
+  const card = p => `<article class="card"><div class="im ${p.photo ? "photo" : ""}"><img src="${imgSrc(p)}" alt=""></div>
+    <div class="tx"><h3>${esc(p.name[0])}</h3>${ar(p.name[1])}${specs(p.specs)}</div></article>`;
+
+  function listsHtml(lists) {
+    return `<div class="lists">${lists.map(l => `<div><h4>${esc(l.title[0])}${ar(l.title[1], "span")}</h4>
+      <ul class="dots ${l.items.length > 8 ? "c3" : l.cols ? "c2" : ""}">${l.items.map(i => `<li>${esc(i[0])}${ar(i[1], "span")}</li>`).join("")}</ul></div>`).join("")}</div>`;
+  }
+  function wide(p) {
+    let table = "";
+    if (p.table) table = `<table class="st"><tr><th>Standard</th><th>Material</th></tr>${p.table.map(r => `<tr><td>${esc(r[0])}</td><td>${esc(r[1])}</td></tr>`).join("")}</table>`;
+    if (p.grades) table = `<table class="st"><tr><th>Grade</th><th>Materials</th><th>Thickness</th><th>Surface</th></tr>${p.grades.map(r => `<tr>${r.map(c => `<td>${esc(c)}</td>`).join("")}</tr>`).join("")}</table>`;
+    return `<article class="wide"><div class="im"><img src="${imgSrc(p)}" alt=""></div>
+      <div class="tx"><h3>${esc(p.name[0])}</h3>${ar(p.name[1])}
+        ${p.text ? `<p class="d">${esc(p.text[0])}</p>${ar(p.text[1], "p", "d")}` : ""}
+        ${specs(p.specs)}</div>
+      ${table || p.lists ? `<div class="full">${table}${p.lists ? listsHtml(p.lists) : ""}</div>` : ""}</article>`;
+  }
+
+  /* ================= COVER ================= */
+  const cover = document.createElement("section");
+  cover.className = "page cover";
+  cover.innerHTML = `<div class="bg" style="background-image:url('../assets/video/hero-poster.jpg')"></div><div class="shade"></div>
+    <div class="in">${brand()}
+      <span class="kick">Products &amp; Services Catalog</span>
+      <h1>Pipes, Fittings,<br>Plates, Valves<br>&amp; <em>Equipment.</em></h1>
+      <div class="ar arname">مؤسسة جبابرة العرب للتجارة</div>
+      <p class="sub">Arab Titans Trading Est. — trading, contracting, fabrication, equipment rental and crusher materials for industry across Saudi Arabia. Commitment, Integrity, Reliability.</p>
+      <div class="ar sub" style="margin-top:2mm">كتالوج المنتجات والخدمات — الالتزام، النزاهة، الموثوقية.</div>
+      <div class="bar"><span>info@arabtitan.com &nbsp;·&nbsp; sales@arabtitan.com &nbsp;·&nbsp; www.arabtitan.com</span><span class="tag">Aramco Vendor ID 10113389</span></div>
+    </div>`;
+  book.appendChild(cover);
+  pages.push(cover);
+
+  /* ================= ABOUT ================= */
+  let b = newPage(["About Us", "من نحن"]);
+  b.innerHTML = `<span class="pill">About Us</span>
+    <p class="lead">At Arab Titans Trading Establishment, we are committed to providing our clients with the highest quality equipment and supplies to meet their diverse needs.</p>
+    ${ar("في مؤسسة جبابرة العرب للتجارة، نلتزم بتزويد عملائنا بأعلى جودة من المعدات والمستلزمات لتلبية احتياجاتهم المتنوعة.", "p")}
+    <div class="cols2 txt" style="margin-top:6mm">
+      <div><p>A leading pioneer in the industrial sector with a dedication to excellence, Arab Titans empowers businesses and individuals across the world with innovative products &amp; services. We are passionate about our company mission, and our commitment to quality and customer satisfaction is unwavering.</p>
+        ${ar("بصفتنا رواداً في القطاع الصناعي ومكرّسين للتميّز، تُمكّن جبابرة العرب الشركات والأفراد حول العالم من خلال منتجات وخدمات مبتكرة. نحن شغوفون برسالة شركتنا، والتزامنا بالجودة ورضا العملاء التزام راسخ لا يتزعزع.", "p")}</div>
+      <div><p>We have never compromised on the quality and the services provided to the customer. We provide our customers with world-leading products and services built on technological excellence, experience, and the highest safety standards, and we work in close cooperation with them to create solutions that enable them to meet their objectives.</p>
+        ${ar("لم نتهاون أبداً في جودة المنتجات والخدمات المقدّمة للعميل، ونقدّم لعملائنا منتجات وخدمات رائدة عالمياً مبنية على التميّز التقني والخبرة وأعلى معايير السلامة.", "p")}</div>
+    </div>
+    <div class="photo-band" style="background-image:url('${IMG}committed.jpg')"></div>
+    <div class="cols2" style="margin-top:7mm">
+      <div class="vm"><h4>Vision<span class="ar">الرؤية</span></h4><div class="txt"><p>Our goal is to provide reliable value added rental services by adding innovation and providing state of the art equipment to our customers committed to quality and excellence through services.</p></div></div>
+      <div class="vm"><h4>Mission<span class="ar">الرسالة</span></h4><div class="txt"><p>Our mission is to provide a one-stop solution to our customers. We aim to boost their working efficiency and reducing the cost at the same time.</p></div></div>
+    </div>
+    <div class="stats"><div><b>13</b><span>Product categories</span></div><div><b>25+</b><span>Renowned clients</span></div><div><b>5</b><span>Vendor approvals</span></div><div><b>13</b><span>Areas of operation</span></div></div>`;
+
+  /* ================= CONTENTS (filled in at the end) ================= */
+  const tocBody = newPage(["Contents", "المحتويات"]);
+
+  /* ================= PRODUCT SECTIONS ================= */
+  const GRID = { pipes: "g2", steel: "g3", forged: "g3", cast: "g3", malleable: "g3", grooved: "g3", fabrication: "g3" };
+  CATALOG.forEach((c, i) => {
+    const num = String(i + 1).padStart(2, "0");
+    if (GRID[c.id]) {
+      flow(c, num, c.items.map(card), GRID[c.id]);
+      if (c.note) { const last = pages[pages.length - 1].querySelector(".body"); last.insertAdjacentHTML("beforeend", `<div class="note"><i></i><div>${esc(c.note[0])}${ar(c.note[1])}</div></div>`); if (overflows(last)) { last.lastElementChild.remove(); newPage(c.name).insertAdjacentHTML("beforeend", `<div class="note"><i></i><div>${esc(c.note[0])}${ar(c.note[1])}</div></div>`); } }
+    } else {
+      flow(c, num, c.items.map(wide), null);
+    }
+  });
+
+  /* ================= SERVICES ================= */
+  const svcNum = String(CATALOG.length + 1).padStart(2, "0");
+  flow({ name: ["Contracting Services", "خدمات المقاولات"] }, svcNum, [
+    wide({ img: "../civil", name: ["Civil Subcontract", "مقاولات الباطن المدنية"],
+      text: ["We work closely with our clients to understand their unique needs and requirements and tailor our services accordingly. Our goal is to exceed our clients' expectations and deliver exceptional results that stand the test of time.", "نعمل عن قرب مع عملائنا لفهم احتياجاتهم ومتطلباتهم الخاصة وتكييف خدماتنا وفقاً لها، وهدفنا تجاوز توقعاتهم وتحقيق نتائج استثنائية تصمد أمام اختبار الزمن."],
+      lists: [{ title: ["Scope", "نطاق العمل"], cols: 2, items: [["Leveling and backfilling", "التسوية والردم"], ["Temporary and permanent Fencing", "التسوير المؤقت والدائم"], ["Yard Preparation", "تجهيز الساحات"], ["Installation of portacabin for office and camp", "تركيب البيوت الجاهزة للمكاتب والمخيمات"], ["Plastering and Tiles fixing work", "أعمال اللياسة وتركيب البلاط"], ["Asphalt Work", "أعمال الأسفلت"], ["All kind of finishing work", "جميع أنواع أعمال التشطيب"]] }] }),
+    wide({ img: "../team-2", name: ["Manpower Services", "خدمات القوى العاملة"],
+      text: ["Comprehensive and reliable manpower services in Saudi Arabia. With a wealth of experience in the industry, we have developed a reputation for providing top-quality manpower solutions to businesses across various sectors.", "خدمات قوى عاملة شاملة وموثوقة في المملكة العربية السعودية، بسمعة راسخة في تقديم حلول قوى عاملة عالية الجودة للشركات في مختلف القطاعات."],
+      lists: [{ title: ["Positions we provide", "الوظائف التي نوفّرها"], items: [["ES&H Manager", "مدير البيئة والسلامة والصحة"], ["ES&H Supervisor/Officer", "مشرف/مسؤول السلامة"], ["QC Manager", "مدير مراقبة الجودة"], ["QC Inspectors", "مفتشو مراقبة الجودة"], ["Procurement Manager", "مدير المشتريات"], ["Procurement Officers", "مسؤولو المشتريات"], ["Engineers", "مهندسون"], ["Document Controller", "مراقب الوثائق"], ["Executive Secretary", "سكرتير تنفيذي"], ["Draftsman", "رسام فني"], ["Surveyor", "مسّاح"], ["Riggers (Level 1, 2 and 3)", "عمال رفع (المستوى 1 و2 و3)"], ["Scaffolding Team", "فريق السقالات"], ["Permit Receiver", "مستلم التصاريح"], ["Operators", "مشغّلون"], ["Skilled Technician", "فنيون مهرة"], ["Skilled Labors", "عمال مهرة"]] }] }),
+    wide({ img: "../demolition", name: ["Demolition & Scrap Clearance", "الهدم وإزالة الخردة"],
+      text: ["Demolition of all camps and buildings, final clearance of Site/Yard/Camp and purchase of all scrap material.", "هدم جميع المخيمات والمباني، والتنظيف النهائي للمواقع والساحات والمخيمات، وشراء جميع مواد الخردة."],
+      lists: [{ title: ["Scrap we purchase", "الخردة التي نشتريها"], cols: 2, items: [["Steel", "حديد"], ["Copper", "نحاس"], ["Cables", "كابلات"], ["Scaffolding", "سقالات"], ["Used Equipment", "معدات مستعملة"], ["Site Scrap Materials", "مواد خردة المواقع"]] }] }),
+  ], null);
+
+  /* ================= APPROVALS & CLIENTS ================= */
+  b = newPage(["Approvals & Clients", "الاعتمادات والعملاء"]);
+  toc.push({ num: String(CATALOG.length + 2).padStart(2, "0"), en: "Approvals & Clients", ar: "الاعتمادات والعملاء", page: pages.length });
+  const appr = [["aramco", "10113389"], ["vendor-102993", "102993"], ["achilles", "00183812"], ["sec", "0002012162"], ["atkins", "S71986613"]];
+  b.innerHTML = `<div class="stitle"><span class="num">${toc[toc.length - 1].num}</span><h2>Approvals &amp; Clients</h2>${ar("الاعتمادات والعملاء", "span")}</div>
+    <div class="cols2"><div class="txt"><span class="pill">Approvals</span><p style="margin-top:0">We are an approved vendor with leading organisations in the Kingdom. All our rental equipment is Aramco approved and TUV certified.</p></div>
+      <div class="txt"><span class="pill">Supply Region</span><p style="margin-top:0">We are committed to providing our customers with world-class equipment solutions, no matter where they are located. With a global network of distributors and partners, we supply our full range of products and services to businesses and organizations in every corner of the world.</p></div></div>
+    <div class="appr">${appr.map(([f, id]) => `<div><img src="${IMG}approvals/${f}.jpg" alt=""><span><small>Vendor ID</small><b>${id}</b></span></div>`).join("")}</div>
+    <div style="margin-top:9mm"><span class="pill">Trusted Partnerships and Collaborations</span></div>
+    <div class="clients">${Array.from({ length: 25 }, (_, i) => `<div><img src="${IMG}clients/client-${String(i + 1).padStart(2, "0")}.png" alt=""></div>`).join("")}</div>
+    <div class="txt" style="margin-top:6mm"><p><b>Areas of operation:</b> Jubail, Tanajeeb, Saffaniyah, Manifa, Ras Al-Khair, Khafji, Narriyah, Al-Hassa, Dammam &amp; Khobar, Riyadh, Qatif, Dareen and Bahrain Causeway.</p></div>`;
+
+  /* ================= BACK COVER ================= */
+  const back = document.createElement("section");
+  back.className = "page back";
+  back.innerHTML = `<div class="wm">TITANS</div><div class="in">${brand().replace('<small>', '<small style="color:rgba(255,255,255,.75)">')}
+    <h2>Building on diversity and experience to construct a Quality Future.</h2>
+    <div class="ar big">مؤسسة جبابرة العرب للتجارة — نبني على التنوّع والخبرة لنشيّد مستقبلاً عالي الجودة.</div>
+    <div class="ct">
+      <div><small>Address</small>P.O Box 135, BLD#302-B Gulf Star Business Center, Al Jubail 31951, Kingdom of Saudi Arabia</div>
+      <div><small>Phone</small>+966 54 596 0866<br>+966 13 362 2412</div>
+      <div><small>Email</small>info@arabtitan.com<br>sales@arabtitan.com</div>
+      <div><small>Website</small>www.arabtitan.com</div>
+    </div></div>`;
+  book.appendChild(back);
+  pages.push(back);
+
+  /* ================= CONTENTS + PAGE NUMBERS ================= */
+  tocBody.innerHTML = `<div class="stitle"><span class="num">—</span><h2>Contents</h2>${ar("المحتويات", "span")}</div>
+    <div class="toc"><div class="grp">Products</div>
+    ${toc.map((t, i) => (i === 9 ? `<div class="grp">Equipment, Vehicles &amp; Materials</div>` : i === 13 ? `<div class="grp">Services &amp; Company</div>` : "") +
+      `<a><span class="n">${t.num}</span><span class="t">${esc(t.en)}${t.count ? `<small>${t.count} ${t.count === 1 ? "product" : "products"}</small>` : ""}</span>${ar(t.ar, "span", "a")}<span class="p">${String(t.page).padStart(2, "0")}</span></a>`).join("")}</div>`;
+  pages.forEach((p, i) => { const pn = p.querySelector(".pn"); if (pn) pn.textContent = String(i + 1).padStart(2, "0"); });
+  document.title = "Arab Titans Trading Est. — Products & Services Catalog";
+});
+</script>
+</body>
+</html>

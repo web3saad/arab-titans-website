@@ -166,6 +166,54 @@ const CATALOG = [
     note: ["We can also manufacture and fabricate the products according to client model, design, dimension & requirement. We are increasing our product range day by day as per industries demand.",
            "يمكننا أيضاً تصنيع المنتجات وفقاً لنموذج العميل وتصميمه وأبعاده ومتطلباته، ونعمل على توسيع مجموعة منتجاتنا يوماً بعد يوم وفقاً لاحتياجات القطاعات."],
   },
+
+  // ---------- Equipment, vehicles, materials & crusher products (from the contracting brochure) ----------
+  {
+    id: "equipment", name: ["Equipment Rental", "تأجير المعدات"], wide: 1, items: [
+      { img: "../equipment", photo: 1, name: ["Aramco Approved & TUV Certified Equipment", "معدات معتمدة من أرامكو وحاصلة على شهادة TUV"],
+        text: ["We provide all Aramco Approved and TUV Certified Equipment's. Our equipment can be provided at competitive rental rates and Daily/Weekly/Monthly intervals. Our priority is to solve our client's business requirements with the exact rental equipment and support services they need, where they need it, and when they need it.",
+               "نوفّر جميع المعدات المعتمدة من أرامكو والحاصلة على شهادة TUV، ويمكن توفيرها بأسعار تأجير تنافسية ولفترات يومية/أسبوعية/شهرية. أولويتنا تلبية متطلبات أعمال عملائنا بمعدات التأجير وخدمات الدعم التي يحتاجونها تماماً، في المكان والوقت الذي يحتاجونها فيه."],
+        lists: [{ title: ["Equipment available for rent", "المعدات المتاحة للتأجير"], cols: 2, items: [
+          ["Mobile Crane", "رافعة متحركة"], ["RT Crane", "رافعة للطرق الوعرة (RT)"], ["Crawler Crane", "رافعة مجنزرة"], ["Excavator", "حفّارة"],
+          ["Wheel loader", "لودر بعجلات"], ["Backhoe", "باكهو"], ["Roller Compactor", "مدحلة"], ["Grader", "جريدر (ممهّدة)"],
+          ["Bobcat", "بوبكات"], ["Man lift", "رافعة أفراد"], ["Scissor lift", "رافعة مقصّية"], ["Forklift", "رافعة شوكية"],
+          ["Dumptruck", "شاحنة قلّابة"], ["Trailer", "مقطورة"], ["Generator", "مولّد كهربائي"], ["Welding Machine", "ماكينة لحام"],
+          ["Tower Light", "برج إنارة"], ["Boom Truck", "شاحنة برافعة"]] }] },
+    ]
+  },
+  {
+    id: "vehicles", name: ["Vehicles & Logistics", "المركبات والخدمات اللوجستية"], wide: 1, items: [
+      { img: "../transport", photo: 1, name: ["Car & Light Vehicle Rental, Transportation & Logistics", "تأجير السيارات والمركبات الخفيفة، والنقل والخدمات اللوجستية"],
+        text: ["We understand the importance of safe, reliable, and efficient transportation for individuals and businesses alike. That is why we provide a wide range of rental options to suit any need.",
+               "ندرك أهمية النقل الآمن والموثوق والفعّال للأفراد والشركات على حد سواء، لذلك نوفّر مجموعة واسعة من خيارات التأجير لتناسب أي احتياج."],
+        lists: [
+          { title: ["Car & Light Vehicle Rental", "تأجير السيارات والمركبات الخفيفة"], cols: 2, items: [["Pick Up", "بيك أب"], ["Coaster", "كوستر"], ["SUV", "سيارة دفع رباعي"], ["Bus", "حافلة"], ["Hiace", "هايس"], ["Diana", "دينا"]] },
+          { title: ["Transportation & Logistics", "النقل والخدمات اللوجستية"], items: [["RC Permit Lowbed", "لوبد بتصريح الهيئة الملكية"], ["RC Permit Flatbed", "سطحة بتصريح الهيئة الملكية"], ["All Kind of Material Transportation", "نقل جميع أنواع المواد"]] },
+        ] },
+    ]
+  },
+  {
+    id: "materials", name: ["Trading Materials", "مواد التجارة"], wide: 1, items: [
+      { img: "../trading", photo: 1, name: ["Trading & Materials", "التجارة والمواد"],
+        text: ["Civil construction, safety, mechanical, scaffolding, fence, electrical and welding materials, plus office stationary and printings.",
+               "مواد البناء المدني والسلامة والمواد الميكانيكية والسقالات والتسوير والمواد الكهربائية واللحام، إضافة إلى القرطاسية المكتبية والمطبوعات."],
+        lists: [{ title: ["Materials we supply", "المواد التي نوردها"], cols: 2, items: [
+          ["Civil Construction Materials", "مواد البناء المدني"], ["Safety Materials", "مواد السلامة"], ["All Mechanical Materials", "جميع المواد الميكانيكية"],
+          ["Scaffolding Materials", "مواد السقالات"], ["Scaffolding Rental", "تأجير السقالات"], ["Fence Material", "مواد التسوير"],
+          ["Office Stationary and Printings", "القرطاسية المكتبية والمطبوعات"], ["Electrical Materials", "المواد الكهربائية"], ["Welding Materials", "مواد اللحام"]] }] },
+    ]
+  },
+  {
+    id: "crusher", name: ["Crusher Materials", "مواد الكسارات"], wide: 1, items: [
+      { img: "../crusher-materials", photo: 1, name: ["Crushers, Quarries & Crusher Materials", "الكسارات والمحاجر ومواد الكسارات"],
+        text: ["Our company is a leading provider of high-quality crushers and crusher materials in Saudi Arabia, designed to meet the unique needs and requirements of various industries, including construction, mining, and quarrying. Our quarries are located in strategic locations across Saudi Arabia and can supply a wide range of materials, including aggregates, limestone, and rocks.",
+               "شركتنا من الموردين الرائدين للكسارات ومواد الكسارات عالية الجودة في المملكة العربية السعودية، المصممة لتلبية الاحتياجات والمتطلبات الخاصة لمختلف القطاعات، بما في ذلك البناء والتعدين والمحاجر. وتقع محاجرنا في مواقع استراتيجية في أنحاء المملكة، وتستطيع توريد مجموعة واسعة من المواد، بما في ذلك الركام والحجر الجيري والصخور."],
+        lists: [
+          { title: ["Crusher materials", "مواد الكسارات"], cols: 2, items: [["Stone", "الحجر"], ["Aggregates", "الركام"], ["Base Course", "طبقة الأساس"], ["Sub Base", "طبقة ما تحت الأساس"], ["Sand", "الرمل"], ["Marl", "المارل"]] },
+          { title: ["Crusher & quarry locations", "مواقع الكسارات والمحاجر"], items: [["North Narriyah", "شمال النعيرية"], ["South Narriyah", "جنوب النعيرية"], ["Al-Summan", "الصمّان"]] },
+        ] },
+    ]
+  },
 ];
 
 // ---------- rendering ----------
