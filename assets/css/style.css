@@ -72,8 +72,11 @@ html[dir="rtl"] .hero-title { font-size: 34px; line-height: 1.25; }
 .header-inner { height: 72px; transition: height .5s var(--ease-out); }
 @media (min-width: 1024px) { .header-inner { height: 92px; } }
 .site-header .logo-sub { color: rgba(255,255,255,.72); transition: color .5s; }
-.site-brand { min-width: 0; }
-.brand-logo-dark { display: none; }
+.site-brand { min-width: 0; gap: 8px; }
+.brand-mark { display: block; object-fit: contain; flex: none; }
+.brand-wordmark-wrap { position: relative; display: block; line-height: 0; }
+.brand-wordmark { display: block; object-fit: contain; }
+.brand-wordmark-dark { display: none; }
 .site-header .lang-btn { border-color: rgba(255,255,255,.38); transition: border-color .3s, color .3s, background-color .3s; }
 .site-header .lang-btn:hover { border-color: var(--red); color: #fff; background: var(--red); }
 
@@ -90,8 +93,8 @@ html[dir="rtl"] .hero-title { font-size: 34px; line-height: 1.25; }
 .site-header::before { content: ""; position: absolute; inset: 0 0 -40px 0; z-index: -1; pointer-events: none; background: linear-gradient(180deg, rgba(0,0,0,.45), rgba(0,0,0,0)); transition: opacity .5s; }
 .site-header.is-scrolled::before { opacity: 0; }
 .site-header.is-scrolled .logo-sub { color: #777; }
-.site-header.is-scrolled .brand-logo-light { display: none; }
-.site-header.is-scrolled .brand-logo-dark { display: block; }
+.site-header.is-scrolled .brand-wordmark-light { display: none; }
+.site-header.is-scrolled .brand-wordmark-dark { display: block; }
 .site-header.is-scrolled .lang-btn { border-color: #d9d9d9; }
 
 /* nav underline */

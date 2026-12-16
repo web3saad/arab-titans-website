@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-labelledby="title">
-  <title id="title">JATE Group mark</title>
-  <g fill="#ff6900">
-    <path d="M48 1h22v42h30c35 0 61 27 61 60v1c0 34-27 61-61 61s-60-27-60-61V82h22v22c0 22 16 39 38 39s39-17 39-39v-1c0-21-17-38-39-38H31c-9 0-17-4-22-12L0 41h48V1Z" transform="translate(5 0) scale(.62 .58)"/>
-    <path d="M38 63h73v17H53c-8 0-13-3-19-10l-9-12h13Z" transform="translate(7 5) scale(.85 .86)"/>
-    <path d="M50 91h63v17H66c-8 0-13-3-19-10l-9-12h12Z" transform="translate(5 0) scale(.85 .82)"/>
-  </g>
-</svg>
