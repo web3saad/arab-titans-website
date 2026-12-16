@@ -1,10 +1,10 @@
 /* Arab Titans Trading Est. — custom styles layered on top of Tailwind */
 
 :root {
-  --red: #c1121f;
-  --red-dark: #a10e19;
-  --red-tint: #f7d6d8;
-  --ink: #1b1b1b;
+  --red: #ff6900;
+  --red-dark: #e85f00;
+  --red-tint: #ffeadb;
+  --ink: #101719;
   --paper: #f4f4f4;
   --ease-out: cubic-bezier(.22, 1, .36, 1);
   --ease-in-out: cubic-bezier(.77, 0, .18, 1);
@@ -72,6 +72,8 @@ html[dir="rtl"] .hero-title { font-size: 34px; line-height: 1.25; }
 .header-inner { height: 72px; transition: height .5s var(--ease-out); }
 @media (min-width: 1024px) { .header-inner { height: 92px; } }
 .site-header .logo-sub { color: rgba(255,255,255,.72); transition: color .5s; }
+.site-brand { min-width: 0; }
+.brand-logo-dark { display: none; }
 .site-header .lang-btn { border-color: rgba(255,255,255,.38); transition: border-color .3s, color .3s, background-color .3s; }
 .site-header .lang-btn:hover { border-color: var(--red); color: #fff; background: var(--red); }
 
@@ -88,6 +90,8 @@ html[dir="rtl"] .hero-title { font-size: 34px; line-height: 1.25; }
 .site-header::before { content: ""; position: absolute; inset: 0 0 -40px 0; z-index: -1; pointer-events: none; background: linear-gradient(180deg, rgba(0,0,0,.45), rgba(0,0,0,0)); transition: opacity .5s; }
 .site-header.is-scrolled::before { opacity: 0; }
 .site-header.is-scrolled .logo-sub { color: #777; }
+.site-header.is-scrolled .brand-logo-light { display: none; }
+.site-header.is-scrolled .brand-logo-dark { display: block; }
 .site-header.is-scrolled .lang-btn { border-color: #d9d9d9; }
 
 /* nav underline */
@@ -167,8 +171,8 @@ body.menu-open { overflow: hidden; }
     linear-gradient(180deg, rgba(8,8,10,.62) 0%, rgba(8,8,10,.30) 32%, rgba(8,8,10,.42) 60%, rgba(8,8,10,.88) 100%),
     linear-gradient(270deg, rgba(8,8,10,.55) 0%, rgba(8,8,10,.15) 55%, rgba(8,8,10,0) 80%);
 }
-.hero-accent { background: radial-gradient(60% 45% at 0% 100%, rgba(193,18,31,.22) 0%, rgba(193,18,31,0) 70%); }
-[dir="rtl"] .hero-accent { background: radial-gradient(60% 45% at 100% 100%, rgba(193,18,31,.22) 0%, rgba(193,18,31,0) 70%); }
+.hero-accent { background: radial-gradient(60% 45% at 0% 100%, rgba(255,105,0,.22) 0%, rgba(255,105,0,0) 70%); }
+[dir="rtl"] .hero-accent { background: radial-gradient(60% 45% at 100% 100%, rgba(255,105,0,.22) 0%, rgba(255,105,0,0) 70%); }
 .hero-title { text-shadow: 0 2px 30px rgba(0,0,0,.25); }
 
 /* headline lines slide up out of a mask, one after another */
@@ -182,7 +186,7 @@ body.menu-open { overflow: hidden; }
 .h-anim { opacity: 0; transform: translateY(26px); animation: fadeUp 1s var(--ease-out) var(--d, 0s) forwards; }
 @keyframes fadeUp { from { opacity: 0; transform: translateY(26px); } to { opacity: 1; transform: none; } }
 
-.hero-card { box-shadow: 0 34px 70px -34px rgba(193,18,31,.65), inset 0 1px 0 rgba(255,255,255,.12); }
+.hero-card { box-shadow: 0 34px 70px -34px rgba(255,105,0,.65), inset 0 1px 0 rgba(255,255,255,.12); }
 
 .scroll-cue { position: absolute; left: 50%; bottom: 26px; transform: translateX(-50%); width: 26px; height: 42px; border: 1.5px solid rgba(255,255,255,.5); border-radius: 14px; justify-content: center; padding-top: 8px; opacity: 0; animation: fadeIn 1s ease 1.4s forwards; }
 .scroll-cue span { width: 3px; height: 8px; border-radius: 2px; background: #fff; animation: cue 1.9s var(--ease-in-out) infinite; }
@@ -235,7 +239,7 @@ body.menu-open { overflow: hidden; }
 .btn { position: relative; overflow: hidden; isolation: isolate; transition: transform .4s var(--ease-out), background-color .3s, color .3s, border-color .3s, box-shadow .4s var(--ease-out); }
 .btn:hover { transform: translateY(-2px); }
 .btn:active { transform: translateY(0); }
-.btn.bg-brand:hover { box-shadow: 0 16px 30px -14px rgba(193,18,31,.7); }
+.btn.bg-brand:hover { box-shadow: 0 16px 30px -14px rgba(255,105,0,.7); }
 .btn.bg-brand::after {
   content: ""; position: absolute; inset: 0; z-index: -1;
   background: linear-gradient(110deg, transparent 30%, rgba(255,255,255,.22) 50%, transparent 70%);
@@ -285,7 +289,7 @@ body.menu-open { overflow: hidden; }
 .no-scrollbar::-webkit-scrollbar { display: none; }
 .cat-tab { transition: background-color .3s, border-color .3s, color .3s, transform .3s var(--ease-out); }
 .cat-tab:hover { transform: translateY(-1px); }
-.cat-tab[aria-selected="true"] { background: var(--red); border-color: var(--red); color: #fff; box-shadow: 0 10px 22px -12px rgba(193,18,31,.7); }
+.cat-tab[aria-selected="true"] { background: var(--red); border-color: var(--red); color: #fff; box-shadow: 0 10px 22px -12px rgba(255,105,0,.7); }
 .cat-tab[aria-selected="true"] .cat-count { color: rgba(255,255,255,.75); }
 .cat-card { animation: fadeUp .75s var(--ease-out) both; animation-delay: calc(var(--i, 0) * 55ms); }
 
